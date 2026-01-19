@@ -1,0 +1,20 @@
+{
+	"name": "@equalizeforge/api",
+	"version": "0.0.0",
+	"private": true,
+	"scripts": {
+		"deploy": "wrangler deploy",
+		"dev": "wrangler dev",
+		"build": "wrangler deploy --dry-run",
+		"lint": "echo \"(vai entrar ESLint depois)\"",
+		"typecheck": "tsc --noEmit",
+		"test": "vitest",
+		"cf-typegen": "wrangler types"
+	},
+	"devDependencies": {
+		"@cloudflare/vitest-pool-workers": "^0.8.19",
+		"typescript": "^5.9.3",
+		"vitest": "~3.2.0",
+		"wrangler": "^4.59.2"
+	}
+}
